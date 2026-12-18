@@ -6,8 +6,8 @@
 //   node tools/hole-to-md.mjs                 whole tree  -> stdout
 //   node tools/hole-to-md.mjs laplace         that branch -> stdout
 //
-// With --one and --all, every cross-reference becomes a link to ./<room-id>.md, so
-// one file per room is the unit. Change LINK below for another link syntax.
+// With --one and --all, every cross-reference becomes a wiki link [[room-id|words]],
+// so one file per room is the unit. Change LINK below for another link syntax.
 //
 // Run it from inside an atlas folder (the one with data.js / hole-data.js).
 // Nothing in the atlas is touched; this only reads the data files.
@@ -41,8 +41,8 @@ const ONE = ALL || argv.includes('--one');     // --all is --one, once per room
 const positional = argv.filter(a => !a.startsWith('--'));
 const root = ALL ? 'root' : (positional[0] || 'root');
 const outDir = ALL ? (positional[0] || 'exports/rooms') : null;
-// How a link to another room is written. Wiki-style would be: (id, text) => `[[${id}|${text}]]`
-const LINK = (id, text) => `[${text}](./${id}.md)`;
+// How a link to another room is written. Markdown files would be: (id, text) => `[${text}](./${id}.md)`
+const LINK = (id, text) => `[[${id}|${text}]]`;
 if (!H.has(root)) { console.error(`no room "${root}". rooms: ${[...H.keys()].join(', ')}`); process.exit(1); }
 
 // ---------- html -> markdown ----------
@@ -85,8 +85,8 @@ const termRe = termEntries.length ? new RegExp('(?<![\\p{L}\\p{N}-])(' +
 const termMap = new Map(termEntries.map(([t, id]) => [t.toLowerCase(), id]));
 function linkify(text, used) {
   if (!ONE || !termRe) return text;
-  // split off $$…$$, $…$ and [..](..) so we never rewrite inside them
-  const parts = text.split(/(\$\$[\s\S]*?\$\$|\$[^$\n]*?\$|\[[^\]]*\]\([^)]*\))/g);
+  // split off $$…$$, $…$, [[..]] and [..](..) so we never rewrite inside them
+  const parts = text.split(/(\$\$[\s\S]*?\$\$|\$[^$\n]*?\$|\[\[[^\]]*\]\]|\[[^\]]*\]\([^)]*\))/g);
   return parts.map((chunk, i) => {
     if (i % 2) return chunk;                                  // the captured math / link
     termRe.lastIndex = 0;

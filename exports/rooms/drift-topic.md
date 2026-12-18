@@ -6,12 +6,12 @@
 
 > Now the system moves even when you do not push.
 
-The drift is a river: if it flows in circles ([recurrent](./weakly-recurrent.md)), you can wait for it to bring you back; otherwise you may only get accessibility.
+The drift is a river: if it flows in circles ([[weakly-recurrent|recurrent]]), you can wait for it to bring you back; otherwise you may only get accessibility.
 
 **Precisely.** $\dot x=f(x)+\sum u_ig_i(x)$. With bounded $u$ you can't switch off or reverse $f$.
 
 **Example.** $\dot x_1=1,\ \dot x_2=u$: the drift pushes right forever.
 
-**Came from:** [Nonlinear systems](./ctrl-nonlinear.md)
+**Came from:** [[ctrl-nonlinear|Nonlinear systems]]
 
-**Doors from here:** [Drift with unconstrained controls](./drift-unconstrained.md) · [Controllability with weakly recurrent drift](./recurrent-drift.md) · [Krener's theorem](./krener.md)
+**Doors from here:** [[drift-unconstrained|Drift with unconstrained controls]] · [[recurrent-drift|Controllability with weakly recurrent drift]] · [[krener|Krener's theorem]]

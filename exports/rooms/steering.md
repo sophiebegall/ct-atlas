@@ -12,6 +12,6 @@ You don't need optimal controls, just any path; glue two or three explicit flows
 
 **Example.** 2025 Q2 with $u=0$: rotation about $0$ with speed 1; $u=1$: translation $\dot x_1=1$, $\dot x_2=0$.
 
-**Came from:** [Exam moves for Q2](./q2-topic.md)
+**Came from:** [[q2-topic|Exam moves for Q2]]
 
-**Tunnels:** [Reachable set](./reachable-set.md) (Explicit controls exhibit points of the reachable set.)
+**Tunnels:** [[reachable-set|Reachable set]] (Explicit controls exhibit points of the reachable set.)

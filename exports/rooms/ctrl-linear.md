@@ -6,8 +6,8 @@
 
 > x′ = Ax + Bu: where a rank check settles everything.
 
-For $x'=Ax+Bu$ the [reachable set](./reachable-set.md) from $0$ is a linear subspace, so [controllability](./ctrl.md) becomes linear algebra. Constant $A,B$: [Kalman](./kalman-cor.md). Time-varying: the [Gramian](./gramian.md) or the $B_k$ test.
+For $x'=Ax+Bu$ the [[reachable-set|reachable set]] from $0$ is a linear subspace, so [[ctrl|controllability]] becomes linear algebra. Constant $A,B$: [[kalman-cor|Kalman]]. Time-varying: the [[gramian|Gramian]] or the $B_k$ test.
 
-**Came from:** [Controllability](./ctrl.md)
+**Came from:** [[ctrl|Controllability]]
 
-**Doors from here:** [Linear autonomous systems](./linear-auto-topic.md) · [Linear time-varying systems](./tv-topic.md)
+**Doors from here:** [[linear-auto-topic|Linear autonomous systems]] · [[tv-topic|Linear time-varying systems]]

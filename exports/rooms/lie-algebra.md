@@ -8,10 +8,10 @@
 
 All directions you can generate: the fields themselves plus every iterated bracket.
 
-**Precisely.** $\mathcal L$ = smallest family of vector fields containing $g_1,\dots,g_m$ and closed under [brackets](./lie-bracket.md) ($w_1,w_2\in\mathcal L\Rightarrow[w_1,w_2]\in\mathcal L$). $\mathcal L(x)=\{w(x):w\in\mathcal L\}$.
+**Precisely.** $\mathcal L$ = smallest family of vector fields containing $g_1,\dots,g_m$ and closed under [[lie-bracket|brackets]] ($w_1,w_2\in\mathcal L\Rightarrow[w_1,w_2]\in\mathcal L$). $\mathcal L(x)=\{w(x):w\in\mathcal L\}$.
 
-**Example.** [Brockett](./brockett.md): $\operatorname{span}\{g_1,g_2,[g_1,g_2]\}(x)=\mathbb R^3$ at every $x$.
+**Example.** [[brockett|Brockett]]: $\operatorname{span}\{g_1,g_2,[g_1,g_2]\}(x)=\mathbb R^3$ at every $x$.
 
-**Came from:** [Chow–Rashevskii (local)](./chow-local.md)
+**Came from:** [[chow-local|Chow–Rashevskii (local)]]
 
-**Tunnels:** [Lie bracket](./lie-bracket.md) (The Lie algebra is closed under brackets.) · [Controllability with weakly recurrent drift](./recurrent-drift.md) (The Lie algebra now includes f.)
+**Tunnels:** [[lie-bracket|Lie bracket]] (The Lie algebra is closed under brackets.) · [[recurrent-drift|Controllability with weakly recurrent drift]] (The Lie algebra now includes f.)

@@ -6,7 +6,7 @@
 
 > Does the tail inherit uniqueness too?
 
-A second optimal tail would glue into a second [optimal control](./opt.md) for (P).
+A second optimal tail would glue into a second [[opt|optimal control]] for (P).
 
 **Precisely.** If $u^*$ is the **unique** optimal control for (P), then $u^*|_{[\hat t,t_1]}$ is the unique optimal control for the tail problem.
 
@@ -18,12 +18,12 @@ A second optimal tail would glue into a second [optimal control](./opt.md) for (
 
 1. Suppose another optimal $\hat u\neq u^*|_{[\hat t,t_1]}$ for the tail.
 
-   Then $\hat J(\hat u)=\hat J(u^*|_{[\hat t,t_1]})$ (the tail of $u^*$ is optimal by the [DPP](./dpp.md)).
+   Then $\hat J(\hat u)=\hat J(u^*|_{[\hat t,t_1]})$ (the tail of $u^*$ is optimal by the [[dpp|DPP]]).
    
-   [Why the tail is optimal](./dpp.md)
+   [[dpp|Why the tail is optimal]]
 
 2. Splice as before: an equally good control, different from $u^*$.
 
    $\hat u_1=u^*$ on $[t_0,\hat t)$, $\hat u$ on $[\hat t,t_1]$. As in the DPP, $J(\hat u_1)-J(u^*)=\hat J(\hat u)-\hat J(u^*|)=0$, so $\hat u_1$ is optimal for $(P)$ and $\hat u_1\neq u^*$. This contradicts uniqueness. $\blacksquare$
 
-**Came from:** [Dynamic programming principle](./dpp.md)
+**Came from:** [[dpp|Dynamic programming principle]]

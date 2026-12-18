@@ -14,8 +14,8 @@ $$\mathcal R_{x_0,T}=\{x_{x_0}(u)(T):u\in\mathcal U\}.$$
 
 **Example.** $\dot x_1=1,\ \dot x_2=u,\ |u|<1$ from $0$: $\mathcal R_{0,t}=\{t\}\times(-t,t)$, a vertical segment.
 
-**Came from:** [Controllability: basic notions](./basics-topic.md)
+**Came from:** [[basics-topic|Controllability: basic notions]]
 
-**Doors from here:** [Global controllability](./global-ctrl.md) · [Local controllability](./local-ctrl.md)
+**Doors from here:** [[global-ctrl|Global controllability]] · [[local-ctrl|Local controllability]]
 
-**Tunnels:** [Recipe: steering with piecewise-constant controls](./steering.md) (Explicit controls exhibit points of the reachable set.)
+**Tunnels:** [[steering|Recipe: steering with piecewise-constant controls]] (Explicit controls exhibit points of the reachable set.)

@@ -12,4 +12,4 @@ Directions pointing "out of" $K$ at $u$: every move into $K$ makes an obtuse ang
 
 **Example.** $K=[a,b]$: $N_K(u)=\{0\}$ inside, $\mathbb R^-$ at $a$, $\mathbb R^+$ at $b$. Interior points of any $K$: $\{0\}$.
 
-**Came from:** [Optimality via the normal cone](./normal-cone-cond.md)
+**Came from:** [[normal-cone-cond|Optimality via the normal cone]]

@@ -6,12 +6,12 @@
 
 > The big theorem of the course.
 
-$H_u=0$ is a local condition; [PMP](./pmp.md) upgrades it to a global maximum over all control values (needed once $u$ is bounded).
+$H_u=0$ is a local condition; [[pmp|PMP]] upgrades it to a global maximum over all control values (needed once $u$ is bounded).
 
-**Precisely.** The [optimal control](./opt.md) maximizes the [Hamiltonian](./hamiltonian.md) pointwise in time.
+**Precisely.** The [[opt|optimal control]] maximizes the [[hamiltonian|Hamiltonian]] pointwise in time.
 
-**Example.** [Bang-bang](./bang-bang.md) controls come straight from maximizing $H$ linear in $u$.
+**Example.** [[bang-bang|Bang-bang]] controls come straight from maximizing $H$ linear in $u$.
 
-**Came from:** [Optimal control](./opt.md)
+**Came from:** [[opt|Optimal control]]
 
-**Doors from here:** [PMP: general statement](./pmp.md) · [Sufficient conditions for optimality](./sufficient.md)
+**Doors from here:** [[pmp|PMP: general statement]] · [[sufficient|Sufficient conditions for optimality]]

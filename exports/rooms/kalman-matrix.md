@@ -12,4 +12,4 @@ Columns = every direction the control can push in, after letting the dynamics ac
 
 **Example.** $A=\begin{pmatrix}0&1\\0&0\end{pmatrix},\ B=e_2$: $AB=e_1$, $C=\begin{pmatrix}0&1\\1&0\end{pmatrix}$, rank 2.
 
-**Came from:** [Kalman theorem: reachable set = span C(A,B)](./kalman-thm.md)
+**Came from:** [[kalman-thm|Kalman theorem: reachable set = span C(A,B)]]

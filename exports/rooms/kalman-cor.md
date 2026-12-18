@@ -6,9 +6,9 @@
 
 > One rank check decides controllability. Why does that work?
 
-From $x_0$ the [reachable set](./reachable-set.md) is $e^{AT}x_0+\operatorname{span}C$: a shifted subspace, so it's all of $\mathbb R^n$ exactly when the span is.
+From $x_0$ the [[reachable-set|reachable set]] is $e^{AT}x_0+\operatorname{span}C$: a shifted subspace, so it's all of $\mathbb R^n$ exactly when the span is.
 
-**Precisely.** $\dot x=Ax+Bu$, $u\in\mathbb R^m$, is [completely controllable](./complete-ctrl.md) $\iff\operatorname{rank}C(A,B)=n$. The condition depends neither on $T$ nor on $x_0$.
+**Precisely.** $\dot x=Ax+Bu$, $u\in\mathbb R^m$, is [[complete-ctrl|completely controllable]] $\iff\operatorname{rank}C(A,B)=n$. The condition depends neither on $T$ nor on $x_0$.
 
 **Example.** HW1: $B=\begin{pmatrix}1&1\\\alpha(\alpha-1)&0\end{pmatrix}$. For $\alpha\in\{0,1\}$ the second row of $C$ vanishes: not controllable.
 
@@ -28,7 +28,7 @@ From $x_0$ the [reachable set](./reachable-set.md) is $e^{AT}x_0+\operatorname{s
 
    This is the Kalman theorem: $\mathcal R_0(T)=\operatorname{Im}C(A,B)$. It is the real content of the proof and has its own proof one level down.
    
-   [Why is the reachable set exactly the span?](./kalman-thm.md)
+   [[kalman-thm|Why is the reachable set exactly the span?]]
 
 3. A shifted subspace is $\mathbb R^n$ iff the subspace is.
 
@@ -40,8 +40,8 @@ From $x_0$ the [reachable set](./reachable-set.md) is $e^{AT}x_0+\operatorname{s
    
    Neither $T$ nor $x_0$ appears in $\operatorname{rank}C=n$, which is why the condition is independent of both. $\blacksquare$
 
-**Came from:** [Linear autonomous systems](./linear-auto-topic.md)
+**Came from:** [[linear-auto-topic|Linear autonomous systems]]
 
-**Doors from here:** [Kalman theorem: reachable set = span C(A,B)](./kalman-thm.md) · [Equivalent forms of the Kalman condition](./hautus.md) · [Linear systems with constrained controls](./linear-constrained.md)
+**Doors from here:** [[kalman-thm|Kalman theorem: reachable set = span C(A,B)]] · [[hautus|Equivalent forms of the Kalman condition]] · [[linear-constrained|Linear systems with constrained controls]]
 
-**Tunnels:** [Complete controllability](./complete-ctrl.md) (Kalman rank n ⇔ complete controllability.) · [B_k test (time-varying Kalman)](./bk-test.md) (B_k reduces to A^kB for constant matrices.) · [Linearization theorem](./linearization-thm.md) (Kalman is checked for the linearized system.)
+**Tunnels:** [[complete-ctrl|Complete controllability]] (Kalman rank n ⇔ complete controllability.) · [[bk-test|B_k test (time-varying Kalman)]] (B_k reduces to A^kB for constant matrices.) · [[linearization-thm|Linearization theorem]] (Kalman is checked for the linearized system.)

@@ -12,6 +12,6 @@ Optimality is global: $u^*$ beats every admissible control, not just nearby ones
 
 **Example.** $\min\int_0^1u^2$, $x'=x+u$: $u^*\equiv0$, $x^*=e^t$.
 
-**Came from:** [The basic optimal control problem](./nc-topic.md)
+**Came from:** [[nc-topic|The basic optimal control problem]]
 
-**Tunnels:** [Necessary conditions (scalar case)](./necessary-cond.md) (Conditions for an optimal pair.) · [Dynamic programming principle](./dpp.md) (Restriction of an optimal pair.)
+**Tunnels:** [[necessary-cond|Necessary conditions (scalar case)]] (Conditions for an optimal pair.) · [[dpp|Dynamic programming principle]] (Restriction of an optimal pair.)

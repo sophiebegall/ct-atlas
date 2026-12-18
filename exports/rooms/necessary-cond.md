@@ -24,9 +24,9 @@ The trick: add a clever zero involving a free function $\lambda$ (the costate), 
    
    $$|x_\varepsilon(t)-x^*(t)|\le CM(t_1-t_0)|\varepsilon|+C\int_{t_0}^t|x_\varepsilon-x^*|\,ds.$$
    
-    [Gronwall](./variation-lemma.md): $|x_\varepsilon(t)-x^*(t)|\le CM(t_1-t_0)e^{C(t_1-t_0)}|\varepsilon|$. So $x_\varepsilon\to x^*$ uniformly, which justifies differentiating under the integral.
+    [[variation-lemma|Gronwall]]: $|x_\varepsilon(t)-x^*(t)|\le CM(t_1-t_0)e^{C(t_1-t_0)}|\varepsilon|$. So $x_\varepsilon\to x^*$ uniformly, which justifies differentiating under the integral.
    
-   [More on this lemma](./variation-lemma.md)
+   [[variation-lemma|More on this lemma]]
 
 2. Best $u^*$ ⇒ $\frac{d}{d\varepsilon}J(u_\varepsilon)=0$ at $\varepsilon=0$.
 
@@ -48,8 +48,8 @@ The trick: add a clever zero involving a free function $\lambda$ (the costate), 
 
    Let $\lambda$ solve $\lambda'=-f_x-\lambda g_x$, $\lambda(t_1)=0$ (a linear ODE, so it has a solution). Both state terms vanish: $\int_{t_0}^{t_1}(f_u+\lambda g_u)h\,dt=0$ for *every* $h$. Take $h=f_u+\lambda g_u$: $\int(f_u+\lambda g_u)^2=0$, so $f_u+\lambda g_u=0$ at continuity points. $\blacksquare$
 
-**Came from:** [The basic optimal control problem](./nc-topic.md)
+**Came from:** [[nc-topic|The basic optimal control problem]]
 
-**Doors from here:** [Variations converge uniformly (Gronwall)](./variation-lemma.md) · [Hamiltonian](./hamiltonian.md)
+**Doors from here:** [[variation-lemma|Variations converge uniformly (Gronwall)]] · [[hamiltonian|Hamiltonian]]
 
-**Tunnels:** [Optimal control / optimal pair](./optimal-pair.md) (Conditions for an optimal pair.) · [Sufficient conditions for optimality](./sufficient.md) (Same conditions H_u = 0, λ′ = −H_x, λ(t₁) = 0.) · [Transversality condition with payoff](./transversality.md) (Only λ(t₁) changes: φ′ instead of 0.)
+**Tunnels:** [[optimal-pair|Optimal control / optimal pair]] (Conditions for an optimal pair.) · [[sufficient|Sufficient conditions for optimality]] (Same conditions H_u = 0, λ′ = −H_x, λ(t₁) = 0.) · [[transversality|Transversality condition with payoff]] (Only λ(t₁) changes: φ′ instead of 0.)

@@ -12,6 +12,6 @@
 
 **Example.** Restricting $\min\int_0^2(x+\frac12u^2)$ to $[1,2]$ gives the same solution.
 
-**Came from:** [Optimal control](./opt.md)
+**Came from:** [[opt|Optimal control]]
 
-**Doors from here:** [Dynamic programming principle](./dpp.md)
+**Doors from here:** [[dpp|Dynamic programming principle]]

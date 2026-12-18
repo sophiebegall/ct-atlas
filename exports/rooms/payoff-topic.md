@@ -12,6 +12,6 @@ Only the end condition for $\lambda$ changes.
 
 **Example.** Pest control: $\min\frac12\int_0^1u^2+x(1)^2$, $x'=x-u$.
 
-**Came from:** [Changing the rules](./opt-variants.md)
+**Came from:** [[opt-variants|Changing the rules]]
 
-**Doors from here:** [Transversality condition with payoff](./transversality.md)
+**Doors from here:** [[transversality|Transversality condition with payoff]]

@@ -6,12 +6,12 @@
 
 > Even if you only have a split second?
 
-However little time you have, you can still reach a neighbourhood of where you are. This is what the [linearization](./lin-topic.md) and [Chow](./chow-local.md) theorems deliver.
+However little time you have, you can still reach a neighbourhood of where you are. This is what the [[lin-topic|linearization]] and [[chow-local|Chow]] theorems deliver.
 
-**Precisely.** STLC at $\bar x$: [locally controllable](./local-ctrl.md) from $\bar x$ at $\bar x$ for **every** $T>0$.
+**Precisely.** STLC at $\bar x$: [[local-ctrl|locally controllable]] from $\bar x$ at $\bar x$ for **every** $T>0$.
 
 **Example.** Pendulum $\ddot x+\sin x=u$ is STLC at $(0,0)$.
 
-**Came from:** [Local controllability](./local-ctrl.md)
+**Came from:** [[local-ctrl|Local controllability]]
 
-**Tunnels:** [Linearization theorem](./linearization-thm.md) (Conclusion: STLC at the equilibrium.) · [Chow–Rashevskii (local)](./chow-local.md) (Conclusion: STLC for driftless systems.)
+**Tunnels:** [[linearization-thm|Linearization theorem]] (Conclusion: STLC at the equilibrium.) · [[chow-local|Chow–Rashevskii (local)]] (Conclusion: STLC for driftless systems.)

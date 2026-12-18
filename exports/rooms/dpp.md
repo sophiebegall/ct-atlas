@@ -34,8 +34,8 @@ The future doesn't care how you got to $x^*(\hat t)$.
    
     contradicting optimality of $u^*$. $\blacksquare$
 
-**Came from:** [Dynamic programming](./dpp-topic.md)
+**Came from:** [[dpp-topic|Dynamic programming]]
 
-**Doors from here:** [DPP: uniqueness version](./dpp-unique.md) · [DPP fails for the head [t₀, t̂]](./dpp-head.md)
+**Doors from here:** [[dpp-unique|DPP: uniqueness version]] · [[dpp-head|DPP fails for the head [t₀, t̂]]]
 
-**Tunnels:** [Optimal control / optimal pair](./optimal-pair.md) (Restriction of an optimal pair.)
+**Tunnels:** [[optimal-pair|Optimal control / optimal pair]] (Restriction of an optimal pair.)

@@ -12,6 +12,6 @@ Convex functions lie *above* their tangents, so every inequality flips.
 
 **Example.** $H=tu^2+t^2x-\lambda u$: convex in $u$, so $u^*=\lambda/(2t)$ is the minimizer.
 
-**Came from:** [PMP: general statement](./pmp.md)
+**Came from:** [[pmp|PMP: general statement]]
 
-**Tunnels:** [PMP under concavity (proof)](./pmp-concave.md) (Convex version for minimization.)
+**Tunnels:** [[pmp-concave|PMP under concavity (proof)]] (Convex version for minimization.)

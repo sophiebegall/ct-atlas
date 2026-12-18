@@ -6,7 +6,7 @@
 
 > H along the optimum cannot jump.
 
-For a fixed control value $H$ is Lipschitz in time; [PMP](./pmp.md) squeezes $\tilde H$ between two such functions.
+For a fixed control value $H$ is Lipschitz in time; [[pmp|PMP]] squeezes $\tilde H$ between two such functions.
 
 **Precisely.** If $(x^*,u^*)$ is optimal with adjoint $\lambda$, then $\tilde H(t)=H(t,x^*(t),u^*(t),\lambda(t))$ is Lipschitz on $[t_0,t_1]$.
 
@@ -34,8 +34,8 @@ For a fixed control value $H$ is Lipschitz in time; [PMP](./pmp.md) squeezes $\t
    
     Swapping $s$ and $t$: $\tilde H(t)\ge\tilde H(s)-\tilde C|t-s|$. Together $|\tilde H(t)-\tilde H(s)|\le\tilde C|t-s|$. $\blacksquare$
 
-**Came from:** [The Hamiltonian along optimal pairs](./ham-topic.md)
+**Came from:** [[ham-topic|The Hamiltonian along optimal pairs]]
 
-**Doors from here:** [Autonomous case: H constant](./ham-constant.md)
+**Doors from here:** [[ham-constant|Autonomous case: H constant]]
 
-**Tunnels:** [PMP: general statement](./pmp.md) (PMP at two times squeezes H̃.)
+**Tunnels:** [[pmp|PMP: general statement]] (PMP at two times squeezes H̃.)

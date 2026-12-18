@@ -6,11 +6,11 @@
 
 > If the linear approximation is controllable, is the real system?
 
-If the derivative of the [endpoint map](./tech-lemma.md) is onto, the inverse function theorem makes the map itself onto a neighbourhood.
+If the derivative of the [[tech-lemma|endpoint map]] is onto, the inverse function theorem makes the map itself onto a neighbourhood.
 
-**Precisely.** $U$ contains a neighbourhood of $0$. If (i) $f(\bar x,0)=0$ and (ii) $A=D_xf(\bar x,0)$, $B=D_uf(\bar x,0)$ satisfy $\operatorname{rank}[B,AB,\dots,A^{n-1}B]=n$, then $\dot x=f(x,u)$ is small-time [locally controllable](./local-ctrl.md) from $\bar x$ at $\bar x$.
+**Precisely.** $U$ contains a neighbourhood of $0$. If (i) $f(\bar x,0)=0$ and (ii) $A=D_xf(\bar x,0)$, $B=D_uf(\bar x,0)$ satisfy $\operatorname{rank}[B,AB,\dots,A^{n-1}B]=n$, then $\dot x=f(x,u)$ is small-time [[local-ctrl|locally controllable]] from $\bar x$ at $\bar x$.
 
-**Example.** Pendulum: $A=\begin{pmatrix}0&1\\-1&0\end{pmatrix}$, $B=e_2$, $C=\begin{pmatrix}0&1\\1&0\end{pmatrix}$: [STLC](./stlc.md) at $(0,0)$.
+**Example.** Pendulum: $A=\begin{pmatrix}0&1\\-1&0\end{pmatrix}$, $B=e_2$, $C=\begin{pmatrix}0&1\\1&0\end{pmatrix}$: [[stlc|STLC]] at $(0,0)$.
 
 **Derivation.** *(not seen on a past paper)*
 
@@ -20,13 +20,13 @@ To use the finite-dimensional inverse function theorem, the proof first shrinks 
 
 1. Pick $n$ controls that the linear system turns into a basis.
 
-   Fix $\tau>0$. [Kalman](./kalman-cor.md) for $y'=Ay+Bv$, $y(0)=0$ gives $\mathcal R_0(\tau)=\mathbb R^n$, so there are [bounded controls](./bounded-topic.md) $v_1,\dots,v_n$ with
+   Fix $\tau>0$. [[kalman-cor|Kalman]] for $y'=Ay+Bv$, $y(0)=0$ gives $\mathcal R_0(\tau)=\mathbb R^n$, so there are [[bounded-topic|bounded controls]] $v_1,\dots,v_n$ with
    
    $$y_i=\int_0^\tau e^{(\tau-s)A}Bv_i(s)\,ds$$
    
     a basis of $\mathbb R^n$.
    
-   [Why Kalman gives this](./kalman-cor.md)
+   [[kalman-cor|Why Kalman gives this]]
 
 2. Build an $n$-parameter family of controls and its endpoint map $F$.
 
@@ -42,14 +42,14 @@ To use the finite-dimensional inverse function theorem, the proof first shrinks 
    
    $$\partial_{a_i}F(0)=z_i(\tau)=\int_0^\tau e^{(\tau-s)A}Bv_i\,ds=y_i.$$
    
-   [The derivative of "where you end up"](./tech-lemma.md)
+   [[tech-lemma|The derivative of "where you end up"]]
 
 4. Inverse function theorem: $F$ covers a neighbourhood of $\bar x$.
 
    $DF(0)=[y_1\cdots y_n]$ is invertible, so $F$ maps a neighbourhood of $0$ onto a neighbourhood of $\bar x$. Every point there is $x(\tau;u_a)$ for an admissible $u_a$: $\bar x\in\operatorname{int}\mathcal R_{\bar x}(\tau)$. Since $\tau>0$ was arbitrary, the system is small-time locally controllable at $\bar x$. $\blacksquare$
 
-**Came from:** [Linearization](./lin-topic.md)
+**Came from:** [[lin-topic|Linearization]]
 
-**Doors from here:** [Technical lemma: derivative of the endpoint map](./tech-lemma.md) · [Kalman for the linearization is only sufficient](./lin-not-necessary.md)
+**Doors from here:** [[tech-lemma|Technical lemma: derivative of the endpoint map]] · [[lin-not-necessary|Kalman for the linearization is only sufficient]]
 
-**Tunnels:** [Kalman rank condition](./kalman-cor.md) (Kalman is checked for the linearized system.) · [Small-time local controllability (STLC)](./stlc.md) (Conclusion: STLC at the equilibrium.) · [Which controllability theorem applies?](./which-theorem.md) (Nonlinear systems at equilibria: linearize first.)
+**Tunnels:** [[kalman-cor|Kalman rank condition]] (Kalman is checked for the linearized system.) · [[stlc|Small-time local controllability (STLC)]] (Conclusion: STLC at the equilibrium.) · [[which-theorem|Which controllability theorem applies?]] (Nonlinear systems at equilibria: linearize first.)

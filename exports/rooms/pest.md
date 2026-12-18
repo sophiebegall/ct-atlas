@@ -12,4 +12,4 @@ The payoff makes $\lambda$ depend on the unknown $x^*(1)$: carry a constant $c$,
 
 **Example.** Without pesticide $x=e^t$ grows; with $u^*$ it decays.
 
-**Came from:** [Transversality condition with payoff](./transversality.md)
+**Came from:** [[transversality|Transversality condition with payoff]]

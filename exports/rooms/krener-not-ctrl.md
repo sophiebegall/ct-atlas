@@ -6,10 +6,10 @@
 
 > The reachable set has interior. Still not controllable?
 
-The drift isn't [recurrent](./weakly-recurrent.md), so there's no way back. That's exactly the gap between [Krener](./krener.md) and Thm. 3.17.
+The drift isn't [[weakly-recurrent|recurrent]], so there's no way back. That's exactly the gap between [[krener|Krener]] and Thm. 3.17.
 
-**Precisely.** $\dot x_1=1,\ \dot x_2=u$, $u\in(-1,1)$, from $0$: $f=e_1,g=e_2$ span $\mathbb R^2$, so Krener applies, but $\mathcal R_0(t)=\{t\}\times(-t,t)$: no point with $x_1<0$ is reached. Not [locally controllable](./local-ctrl.md) at $0$.
+**Precisely.** $\dot x_1=1,\ \dot x_2=u$, $u\in(-1,1)$, from $0$: $f=e_1,g=e_2$ span $\mathbb R^2$, so Krener applies, but $\mathcal R_0(t)=\{t\}\times(-t,t)$: no point with $x_1<0$ is reached. Not [[local-ctrl|locally controllable]] at $0$.
 
 **Example.** HW3: $\dot x=y^3,\ \dot y=u$ satisfies Krener; local controllability there needs an explicit construction.
 
-**Came from:** [Krener's theorem](./krener.md)
+**Came from:** [[krener|Krener's theorem]]

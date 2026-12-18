@@ -6,7 +6,7 @@
 
 > When are the conditions enough, not only necessary?
 
-[Necessary conditions](./necessary-cond.md) + joint concavity ⇒ the candidate is the global optimum. ([PMP](./pmp.md) only needed concavity in $u$ because $x^*$ was fixed.)
+[[necessary-cond|Necessary conditions]] + joint concavity ⇒ the candidate is the global optimum. ([[pmp|PMP]] only needed concavity in $u$ because $x^*$ was fixed.)
 
 **Precisely.** $f,g\in C^1$ concave in $(x,u)$ (convex for min). If $u^*$, $x^*$ and a piecewise differentiable $\lambda$ satisfy $H_u=0$, $\lambda'=-H_x$, $\lambda(t_1)=0$, $\lambda\ge0$, then $J(u^*)\ge J(u)$ for every admissible $u$.
 
@@ -40,6 +40,6 @@
    
     the bracket is $\ge0$ by joint concavity of $g$, and $\lambda\ge0$. $\blacksquare$
 
-**Came from:** [Pontryagin maximum principle](./pmp-topic.md)
+**Came from:** [[pmp-topic|Pontryagin maximum principle]]
 
-**Tunnels:** [PMP under concavity (proof)](./pmp-concave.md) (Concave in (x,u) gives global optimality of J.) · [Necessary conditions (scalar case)](./necessary-cond.md) (Same conditions H_u = 0, λ′ = −H_x, λ(t₁) = 0.)
+**Tunnels:** [[pmp-concave|PMP under concavity (proof)]] (Concave in (x,u) gives global optimality of J.) · [[necessary-cond|Necessary conditions (scalar case)]] (Same conditions H_u = 0, λ′ = −H_x, λ(t₁) = 0.)

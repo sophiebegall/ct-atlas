@@ -20,7 +20,7 @@ Energy conservation for Hamilton's equations $x'=H_\lambda$, $\lambda'=-H_x$.
 
    From the previous theorem. A Lipschitz function on an interval is absolutely continuous: differentiable a.e. and $\tilde H(t)-\tilde H(t_0)=\int_{t_0}^t\tilde H'$.
    
-   [Why $\tilde H$ is Lipschitz](./ham-lipschitz.md)
+   [[ham-lipschitz|Why $\tilde H$ is Lipschitz]]
 
 2. Where it is differentiable, $\tilde H'=0$.
 
@@ -30,7 +30,7 @@ Energy conservation for Hamilton's equations $x'=H_\lambda$, $\lambda'=-H_x$.
    
     using $x^{*\prime}=g=H_\lambda$, $\lambda'=-H_x$, $H_u=0$, and $H_t=0$ (autonomous).
    
-   **Without differentiating $u^*$**: fix such a $t$ (also a continuity point of $u^*$, so $x^*$, $\lambda$ are differentiable there) and put $\varphi(s)=H(x^*(s),u^*(t),\lambda(s))$. By the [PMP](./pmp.md), $\tilde H(s)\ge\varphi(s)$ with equality at $s=t$, so $\tilde H-\varphi$ has a minimum at $t$ and $\tilde H'(t)=\varphi'(t)=H_xH_\lambda+H_\lambda(-H_x)=0$.
+   **Without differentiating $u^*$**: fix such a $t$ (also a continuity point of $u^*$, so $x^*$, $\lambda$ are differentiable there) and put $\varphi(s)=H(x^*(s),u^*(t),\lambda(s))$. By the [[pmp|PMP]], $\tilde H(s)\ge\varphi(s)$ with equality at $s=t$, so $\tilde H-\varphi$ has a minimum at $t$ and $\tilde H'(t)=\varphi'(t)=H_xH_\lambda+H_\lambda(-H_x)=0$.
 
 3. Lipschitz + derivative $0$ a.e. ⇒ constant.
 
@@ -38,4 +38,4 @@ Energy conservation for Hamilton's equations $x'=H_\lambda$, $\lambda'=-H_x$.
    
    Lipschitz is really needed: the Cantor function has derivative $0$ a.e. and is not constant.
 
-**Came from:** [Lipschitz continuity of the Hamiltonian](./ham-lipschitz.md)
+**Came from:** [[ham-lipschitz|Lipschitz continuity of the Hamiltonian]]

@@ -12,4 +12,4 @@ Points near $x_0$ come back near $x_0$, arbitrarily late. The drift can't carry 
 
 **Example.** Centre $f=(-x_2,x_1)$: all orbits $2\pi$-periodic; take $\bar x_0=x_0$, $t^*=2\pi k>t$.
 
-**Came from:** [Controllability with weakly recurrent drift](./recurrent-drift.md)
+**Came from:** [[recurrent-drift|Controllability with weakly recurrent drift]]

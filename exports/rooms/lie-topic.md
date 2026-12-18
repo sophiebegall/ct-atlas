@@ -8,10 +8,10 @@
 
 Wiggling two controls back and forth creates net motion in a third direction, of order $t^2$.
 
-**Precisely.** When [linearization](./lin-topic.md) fails, [brackets](./lie-bracket.md) of the control vector fields reveal extra directions of motion.
+**Precisely.** When [[lin-topic|linearization]] fails, [[lie-bracket|brackets]] of the control vector fields reveal extra directions of motion.
 
-**Example.** [Brockett](./brockett.md): $u=(\sin\omega t,\cos\omega t)$ moves $x_3$ at rate $-1/\omega$ while $(x_1,x_2)$ circles.
+**Example.** [[brockett|Brockett]]: $u=(\sin\omega t,\cos\omega t)$ moves $x_3$ at rate $-1/\omega$ while $(x_1,x_2)$ circles.
 
-**Came from:** [Nonlinear systems](./ctrl-nonlinear.md)
+**Came from:** [[ctrl-nonlinear|Nonlinear systems]]
 
-**Doors from here:** [Lie bracket](./lie-bracket.md)
+**Doors from here:** [[lie-bracket|Lie bracket]]

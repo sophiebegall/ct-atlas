@@ -12,6 +12,6 @@ Boundary conditions are split: $x$ fixed at the start, $\lambda$ at the end. Oft
 
 **Example.** $\min\int_0^2(x+\frac12u^2)$, $x'=x+u$: $\lambda=e^{2-t}-1$, $u^*=1-e^{2-t}$.
 
-**Came from:** [The basic optimal control problem](./nc-topic.md)
+**Came from:** [[nc-topic|The basic optimal control problem]]
 
-**Tunnels:** [Hamiltonian](./hamiltonian.md) (The scheme works with H.) · [Which case am I in?](./which-case.md) (Start from the scheme, adjust end condition and u-rule.)
+**Tunnels:** [[hamiltonian|Hamiltonian]] (The scheme works with H.) · [[which-case|Which case am I in?]] (Start from the scheme, adjust end condition and u-rule.)

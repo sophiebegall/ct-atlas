@@ -8,10 +8,10 @@
 
 The strongest notion: any start, any target, any time budget.
 
-**Precisely.** **Completely controllable**: [globally controllable](./global-ctrl.md) from every $x_0\in\mathbb R^n$ and for every $T>0$.
+**Precisely.** **Completely controllable**: [[global-ctrl|globally controllable]] from every $x_0\in\mathbb R^n$ and for every $T>0$.
 
 **Example.** $\dot x=Ax+Bu$, $u\in\mathbb R^m$, with $\operatorname{rank}C(A,B)=n$.
 
-**Came from:** [Global controllability](./global-ctrl.md)
+**Came from:** [[global-ctrl|Global controllability]]
 
-**Tunnels:** [Kalman rank condition](./kalman-cor.md) (Kalman rank n ⇔ complete controllability.)
+**Tunnels:** [[kalman-cor|Kalman rank condition]] (Kalman rank n ⇔ complete controllability.)

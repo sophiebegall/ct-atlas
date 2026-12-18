@@ -10,8 +10,8 @@ The scalar formulas with transposes: $\langle p,\nabla_xg\,w\rangle=\langle(\nab
 
 **Precisely.** $p'=-\nabla_xf(t,x^*,u^*)-(\nabla_xg)^Tp$, $p(T)=\nabla_x\varphi(x^*(T))$, and $\int_0^T[\nabla_uf+(\nabla_ug)^Tp]\cdot v\le0$ for all admissible directions $v$.
 
-**Example.** [Bang-bang](./bang-bang.md) example: $p'=(-1,p_1)$, $p(5)=0$ ⇒ $p_1=5-t$, $p_2=-\frac12(5-t)^2$.
+**Example.** [[bang-bang|Bang-bang]] example: $p'=(-1,p_1)$, $p(5)=0$ ⇒ $p_1=5-t$, $p_2=-\frac12(5-t)^2$.
 
-**Came from:** [ℝⁿ states and convex control sets](./rn-topic.md)
+**Came from:** [[rn-topic|ℝⁿ states and convex control sets]]
 
-**Tunnels:** [Transversality condition with payoff](./transversality.md) (Vector version: p(T) = ∇φ.) · [Optimality via the normal cone](./normal-cone-cond.md) (p solves the adjoint equation.)
+**Tunnels:** [[transversality|Transversality condition with payoff]] (Vector version: p(T) = ∇φ.) · [[normal-cone-cond|Optimality via the normal cone]] (p solves the adjoint equation.)

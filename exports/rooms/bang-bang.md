@@ -12,4 +12,4 @@ No penalty on $u$ ⇒ no reason to be moderate: full on or full off.
 
 **Example.** $\min\int_0^5(4u+x_1)$, $0\le u\le1$: $H_u=-\frac12(t^2-8t+7)$, $u^*=1$ on $[0,1]$, $0$ on $(1,5]$.
 
-**Came from:** [Optimality conditions with bounds](./bounded-conditions.md)
+**Came from:** [[bounded-conditions|Optimality conditions with bounds]]

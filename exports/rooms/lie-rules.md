@@ -12,4 +12,4 @@ Antisymmetry: swapping the order of the loop reverses the gap.
 
 **Example.** If $f,g$ are constant, $[f,g]=0$. If $g$ is constant, $[f,g]=-Df\,g$.
 
-**Came from:** [Lie bracket](./lie-bracket.md)
+**Came from:** [[lie-bracket|Lie bracket]]

@@ -12,6 +12,6 @@ Always start with $H=f+\lambda g$; only the end condition for $\lambda$ and the 
 
 **Example.** 2025 midterm Q3: free $u$, then $0\le u\le2$.
 
-**Came from:** [Optimal control](./opt.md)
+**Came from:** [[opt|Optimal control]]
 
-**Doors from here:** [Which case am I in?](./which-case.md) · [Q3 traps](./q3-traps.md)
+**Doors from here:** [[which-case|Which case am I in?]] · [[q3-traps|Q3 traps]]

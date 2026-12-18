@@ -12,6 +12,6 @@ Most lost points are sign errors and forgotten pieces, not hard maths.
 
 **Example.** In the lecture's bounded exercise the case $\lambda2$: say "never happens".
 
-**Came from:** [Exam moves for Q3](./q3-topic.md)
+**Came from:** [[q3-topic|Exam moves for Q3]]
 
-**Tunnels:** [Which case am I in?](./which-case.md) (Checklist for the same problems.)
+**Tunnels:** [[which-case|Which case am I in?]] (Checklist for the same problems.)

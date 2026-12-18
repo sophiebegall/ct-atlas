@@ -12,6 +12,6 @@ At a bound you can only push the control inwards, so the derivative only has to 
 
 **Example.** $\max\int_0^2(2x-u^2)$, $x'=x+u$, $0\le u\le2$.
 
-**Came from:** [Changing the rules](./opt-variants.md)
+**Came from:** [[opt-variants|Changing the rules]]
 
-**Doors from here:** [Optimality conditions with bounds](./bounded-conditions.md)
+**Doors from here:** [[bounded-conditions|Optimality conditions with bounds]]

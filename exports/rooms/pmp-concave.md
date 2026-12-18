@@ -18,9 +18,9 @@ Concavity turns "derivative zero" into "global maximum". $\lambda\ge0$ keeps $\l
 
 1. Hypotheses.
 
-   $f,g\in C^1$ concave in $u$; $H_u(t,x^*,u^*,\lambda)=0$ from the [necessary conditions](./necessary-cond.md); $\lambda(t)\ge0$ (not needed if $g$ is affine in $u$).
+   $f,g\in C^1$ concave in $u$; $H_u(t,x^*,u^*,\lambda)=0$ from the [[necessary-cond|necessary conditions]]; $\lambda(t)\ge0$ (not needed if $g$ is affine in $u$).
    
-   [Where $H_u=0$ comes from](./necessary-cond.md)
+   [[necessary-cond|Where $H_u=0$ comes from]]
 
 2. Tangent-line inequalities for $f$ and $g$.
 
@@ -36,6 +36,6 @@ Concavity turns "derivative zero" into "global maximum". $\lambda\ge0$ keeps $\l
    
     So $H(t,x^*,u,\lambda)\le H(t,x^*,u^*,\lambda)$ for every $u$. $\blacksquare$
 
-**Came from:** [PMP: general statement](./pmp.md)
+**Came from:** [[pmp|PMP: general statement]]
 
-**Tunnels:** [PMP: minimization version](./pmp-min.md) (Convex version for minimization.) · [Sufficient conditions for optimality](./sufficient.md) (Concave in (x,u) gives global optimality of J.)
+**Tunnels:** [[pmp-min|PMP: minimization version]] (Convex version for minimization.) · [[sufficient|Sufficient conditions for optimality]] (Concave in (x,u) gives global optimality of J.)

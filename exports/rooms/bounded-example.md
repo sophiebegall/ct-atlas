@@ -12,4 +12,4 @@ $H$ strictly concave in $u$: the interior solution $\lambda/2$ clipped to $[0,2]
 
 **Example.** $x^*=4e^t-2$ on the first piece, then $4e^t-\frac92e^{t-2}-\frac12e^{2-t}+1$, glued by continuity.
 
-**Came from:** [Optimality conditions with bounds](./bounded-conditions.md)
+**Came from:** [[bounded-conditions|Optimality conditions with bounds]]

@@ -12,4 +12,4 @@ $M(t,s)$ transports a state from time $s$ to time $t$ under the free dynamics.
 
 **Example.** $A$ constant $=2I+N$: $M(T,t)=e^{2(T-t)}\begin{pmatrix}1&T-t\\0&1\end{pmatrix}$.
 
-**Came from:** [Gramian criterion](./gramian.md)
+**Came from:** [[gramian|Gramian criterion]]

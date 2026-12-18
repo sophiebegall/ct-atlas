@@ -8,7 +8,7 @@
 
 $e^{tA}=\sum t^kA^k/k!$ only produces directions $A^kb_j$, and Cayley–Hamilton says nothing new appears after $A^{n-1}$.
 
-**Precisely.** For every $T>0$, the [reachable set](./reachable-set.md) of $\dot x=Ax+Bu$, $x(0)=0$, $u$ piecewise continuous in $\mathbb R^m$, is the span of the columns of $C(A,B)$.
+**Precisely.** For every $T>0$, the [[reachable-set|reachable set]] of $\dot x=Ax+Bu$, $x(0)=0$, $u$ piecewise continuous in $\mathbb R^m$, is the span of the columns of $C(A,B)$.
 
 **Example.** Double integrator: span $=\mathbb R^2$, so every point is reachable in any time.
 
@@ -50,8 +50,8 @@ The proof packages both halves at once: two subspaces are equal iff their orthog
 
    $\mathcal R_0(T)^\perp=(\operatorname{Im}C(A,B))^\perp$, so $\mathcal R_0(T)=\operatorname{Im}C(A,B)$, for every $T>0$. $\blacksquare$
    
-   [Why stop at $A^{n-1}B$?](./kalman-matrix.md)
+   [[kalman-matrix|Why stop at $A^{n-1}B$?]]
 
-**Came from:** [Kalman rank condition](./kalman-cor.md)
+**Came from:** [[kalman-cor|Kalman rank condition]]
 
-**Doors from here:** [Kalman (controllability) matrix](./kalman-matrix.md)
+**Doors from here:** [[kalman-matrix|Kalman (controllability) matrix]]

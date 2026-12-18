@@ -12,4 +12,4 @@ A "hidden mode" is a left eigenvector the control can't see. Controllable means 
 
 **Example.** $A=\operatorname{diag}(1,2)$, $B=e_1$: $z=e_2$ is an eigenvector of $A^T$ with $B^Tz=0$, so not controllable.
 
-**Came from:** [Kalman rank condition](./kalman-cor.md)
+**Came from:** [[kalman-cor|Kalman rank condition]]

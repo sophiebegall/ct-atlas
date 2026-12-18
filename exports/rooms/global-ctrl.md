@@ -10,10 +10,10 @@ Every target is reachable, at that fixed time.
 
 **Precisely.** The system is **globally controllable at time $T>0$** (from $x_0$) if $\mathcal R_{x_0,T}=\mathbb R^n$.
 
-**Example.** Double integrator $\dot x_1=x_2,\ \dot x_2=u$, $u\in\mathbb R$: globally controllable for every $T$ ([Kalman](./kalman-cor.md)).
+**Example.** Double integrator $\dot x_1=x_2,\ \dot x_2=u$, $u\in\mathbb R$: globally controllable for every $T$ ([[kalman-cor|Kalman]]).
 
-**Came from:** [Reachable set](./reachable-set.md)
+**Came from:** [[reachable-set|Reachable set]]
 
-**Doors from here:** [Complete controllability](./complete-ctrl.md)
+**Doors from here:** [[complete-ctrl|Complete controllability]]
 
-**Tunnels:** [Gramian criterion](./gramian.md) (G_T invertible ⇔ globally controllable in time T.)
+**Tunnels:** [[gramian|Gramian criterion]] (G_T invertible ⇔ globally controllable in time T.)

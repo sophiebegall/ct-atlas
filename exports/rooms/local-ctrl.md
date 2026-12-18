@@ -10,10 +10,10 @@ You can't reach everything, but you can reach a whole ball around $x_1$: small c
 
 **Precisely.** The system is **locally controllable from $x_0$ in time $T>0$ at $x_1$** if there is an open neighbourhood $N$ of $x_1$ with $N\subset\mathcal R_{x_0,T}$.
 
-**Example.** $\dot x=Ax+Bu$ with [Kalman](./kalman-cor.md) and $0\in\operatorname{int}U$: locally controllable at $e^{AT}x_0$.
+**Example.** $\dot x=Ax+Bu$ with [[kalman-cor|Kalman]] and $0\in\operatorname{int}U$: locally controllable at $e^{AT}x_0$.
 
-**Came from:** [Reachable set](./reachable-set.md)
+**Came from:** [[reachable-set|Reachable set]]
 
-**Doors from here:** [Small-time local controllability (STLC)](./stlc.md)
+**Doors from here:** [[stlc|Small-time local controllability (STLC)]]
 
-**Tunnels:** [Linear systems with constrained controls](./linear-constrained.md) (Conclusion is local controllability at e^{AT}x₀.)
+**Tunnels:** [[linear-constrained|Linear systems with constrained controls]] (Conclusion is local controllability at e^{AT}x₀.)

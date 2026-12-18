@@ -28,7 +28,7 @@ The gradient of the objective may only point where you're not allowed to go.
    
     Optimality makes it $\le0$ for every $v\in K$.
    
-   [The adjoint vector](./adjoint-rn.md)
+   [[adjoint-rn|The adjoint vector]]
 
 3. That inequality is the definition of the normal cone.
 
@@ -36,10 +36,10 @@ The gradient of the objective may only point where you're not allowed to go.
    
    Special cases: $K=L^2$ (free): $N_K=\{0\}$, so $f_u+g_u^\top p=0$. $K=\{a\le u\le b\}$: pointwise, $0\Rightarrow u^*=b$.
    
-   [What the normal cone looks like](./normal-cone.md)
+   [[normal-cone|What the normal cone looks like]]
 
-**Came from:** [ℝⁿ states and convex control sets](./rn-topic.md)
+**Came from:** [[rn-topic|ℝⁿ states and convex control sets]]
 
-**Doors from here:** [Normal cone](./normal-cone.md)
+**Doors from here:** [[normal-cone|Normal cone]]
 
-**Tunnels:** [Optimality conditions with bounds](./bounded-conditions.md) (K = [a,b] gives the three cases.) · [Adjoint equation in ℝⁿ](./adjoint-rn.md) (p solves the adjoint equation.)
+**Tunnels:** [[bounded-conditions|Optimality conditions with bounds]] (K = [a,b] gives the three cases.) · [[adjoint-rn|Adjoint equation in ℝⁿ]] (p solves the adjoint equation.)

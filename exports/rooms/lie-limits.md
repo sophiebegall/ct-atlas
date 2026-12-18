@@ -48,4 +48,4 @@ $$[f,g](\bar x)=\lim_{\varepsilon\to0^+}\frac{\phi^g_\varepsilon(\phi^f_\varepsi
    
    This last step is a short way to get the loop version; the notes may expand all four flows instead. Same result.
 
-**Came from:** [Lie bracket](./lie-bracket.md)
+**Came from:** [[lie-bracket|Lie bracket]]

@@ -12,4 +12,4 @@ Small change in control ⇒ small change in state. This lets you swap limit and 
 
 **Example.** Mean value theorem: $|x^\varepsilon-x^*|\le CM(t_1-t_0)\varepsilon+C\int|x^\varepsilon-x^*|$, then Gronwall.
 
-**Came from:** [Necessary conditions (scalar case)](./necessary-cond.md)
+**Came from:** [[necessary-cond|Necessary conditions (scalar case)]]

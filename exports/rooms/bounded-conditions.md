@@ -18,9 +18,9 @@ $H_u>0$ means "more $u$ is better", so you go as high as allowed.
 
 1. One-sided first variation: $\int H_u h\le0$ for every inward $h$.
 
-   If $u^*+\varepsilon h$ is admissible for $0<\varepsilon\le\varepsilon_0$, then $J(u^*+\varepsilon h)\le J(u^*)$, so the right derivative at $0$ is $\le0$. With the [costate](./necessary-cond.md) chosen as in the unbounded case, that derivative is $\int_{t_0}^{t_1}(f_u+\lambda g_u)h\,dt=\int H_uh\,dt$. So $\int H_uh\le0$.
+   If $u^*+\varepsilon h$ is admissible for $0<\varepsilon\le\varepsilon_0$, then $J(u^*+\varepsilon h)\le J(u^*)$, so the right derivative at $0$ is $\le0$. With the [[necessary-cond|costate]] chosen as in the unbounded case, that derivative is $\int_{t_0}^{t_1}(f_u+\lambda g_u)h\,dt=\int H_uh\,dt$. So $\int H_uh\le0$.
    
-   [One-sided variations](./one-sided.md)
+   [[one-sided|One-sided variations]]
 
 2. Case $u^*(s)0$ and localise.
 
@@ -36,8 +36,8 @@ $H_u>0$ means "more $u$ is better", so you go as high as allowed.
    
    Read off: interior $\Rightarrow H_u=0$; $u^*=a\Rightarrow H_u\le0$; $u^*=b\Rightarrow H_u\ge0$. For minimisation, all signs flip. $\blacksquare$
 
-**Came from:** [Problems with bounded controls](./bounded-topic.md)
+**Came from:** [[bounded-topic|Problems with bounded controls]]
 
-**Doors from here:** [One-sided first-order condition](./one-sided.md) · [Bang-bang control](./bang-bang.md) · [Example: max ∫(2x − u²), 0 ≤ u ≤ 2](./bounded-example.md)
+**Doors from here:** [[one-sided|One-sided first-order condition]] · [[bang-bang|Bang-bang control]] · [[bounded-example|Example: max ∫(2x − u²), 0 ≤ u ≤ 2]]
 
-**Tunnels:** [PMP: general statement](./pmp.md) (Same as maximizing H over [a,b].) · [Optimality via the normal cone](./normal-cone-cond.md) (K = [a,b] gives the three cases.) · [Which case am I in?](./which-case.md) (Sign rules for bounded u.)
+**Tunnels:** [[pmp|PMP: general statement]] (Same as maximizing H over [a,b].) · [[normal-cone-cond|Optimality via the normal cone]] (K = [a,b] gives the three cases.) · [[which-case|Which case am I in?]] (Sign rules for bounded u.)

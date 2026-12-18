@@ -10,10 +10,10 @@ Accessibility: you can reach an open set, arbitrarily close to the start. But no
 
 **Precisely.** $f,g_i$ smooth, $0\in\operatorname{int}U$, $\operatorname{span}\mathcal L_f(x)=\mathbb R^n$ for all $x$. Then for every $T>0$ the set $\bigcup_{0\le t\le T}\mathcal R_{\bar x}(t)$ has nonempty interior and $\bar x$ lies in the closure of that interior.
 
-**Example.** $\dot x_1=1,\ \dot x_2=u$: [reachable set](./reachable-set.md) is a cone opening to the right of $0$. Interior, yes; neighbourhood of $0$, no.
+**Example.** $\dot x_1=1,\ \dot x_2=u$: [[reachable-set|reachable set]] is a cone opening to the right of $0$. Interior, yes; neighbourhood of $0$, no.
 
-**Came from:** [Systems with drift](./drift-topic.md)
+**Came from:** [[drift-topic|Systems with drift]]
 
-**Doors from here:** [Krener ≠ controllability](./krener-not-ctrl.md)
+**Doors from here:** [[krener-not-ctrl|Krener ≠ controllability]]
 
-**Tunnels:** [Controllability with weakly recurrent drift](./recurrent-drift.md) (Without recurrence only accessibility remains.)
+**Tunnels:** [[recurrent-drift|Controllability with weakly recurrent drift]] (Without recurrence only accessibility remains.)

@@ -22,7 +22,7 @@ $\lambda(t)$ is the marginal value of one more unit of state. At the final time 
    
    $$J(u_\varepsilon)=\int_{t_0}^{t_1}\bigl[f+\lambda'x_\varepsilon+\lambda g\bigr]dt-\lambda(t_1)x_\varepsilon(t_1)+\lambda(t_0)x_0+\varphi(x_\varepsilon(t_1)).$$
    
-   [The basic derivation](./necessary-cond.md)
+   [[necessary-cond|The basic derivation]]
 
 2. Differentiate at $\varepsilon=0$: one extra boundary term.
 
@@ -36,8 +36,8 @@ $\lambda(t)$ is the marginal value of one more unit of state. At the final time 
    
    In $\mathbb R^n$ the same computation gives $p(T)=\nabla_x\varphi(x^*(T))$.
 
-**Came from:** [Problems with final payoff](./payoff-topic.md)
+**Came from:** [[payoff-topic|Problems with final payoff]]
 
-**Doors from here:** [Example: pest population control](./pest.md)
+**Doors from here:** [[pest|Example: pest population control]]
 
-**Tunnels:** [Necessary conditions (scalar case)](./necessary-cond.md) (Only λ(t₁) changes: φ′ instead of 0.) · [One-sided first-order condition](./one-sided.md) (Same λ, now with one-sided variations.) · [Adjoint equation in ℝⁿ](./adjoint-rn.md) (Vector version: p(T) = ∇φ.)
+**Tunnels:** [[necessary-cond|Necessary conditions (scalar case)]] (Only λ(t₁) changes: φ′ instead of 0.) · [[one-sided|One-sided first-order condition]] (Same λ, now with one-sided variations.) · [[adjoint-rn|Adjoint equation in ℝⁿ]] (Vector version: p(T) = ∇φ.)

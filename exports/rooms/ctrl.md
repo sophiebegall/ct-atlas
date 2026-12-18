@@ -6,10 +6,10 @@
 
 > Where can you get to?
 
-Fix a start $x_0$. Every control gives a path, and the endpoints at time $T$ form the *[reachable set](./reachable-set.md)*. Controllability asks how big that set is: everything (global), or at least a neighbourhood (local).
+Fix a start $x_0$. Every control gives a path, and the endpoints at time $T$ form the *[[reachable-set|reachable set]]*. Controllability asks how big that set is: everything (global), or at least a neighbourhood (local).
 
-The tool depends on the system. Linear: a rank test. Nonlinear: [linearise](./lin-topic.md) at an equilibrium, or use [Lie brackets](./lie-bracket.md).
+The tool depends on the system. Linear: a rank test. Nonlinear: [[lin-topic|linearise]] at an equilibrium, or use [[lie-bracket|Lie brackets]].
 
-**Came from:** [Control theory](./root.md)
+**Came from:** [[root|Control theory]]
 
-**Doors from here:** [Controllability: basic notions](./basics-topic.md) · [Linear systems](./ctrl-linear.md) · [Nonlinear systems](./ctrl-nonlinear.md) · [Exam moves for Q2](./q2-topic.md)
+**Doors from here:** [[basics-topic|Controllability: basic notions]] · [[ctrl-linear|Linear systems]] · [[ctrl-nonlinear|Nonlinear systems]] · [[q2-topic|Exam moves for Q2]]

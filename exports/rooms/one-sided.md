@@ -16,6 +16,6 @@ $$\frac{d}{d\varepsilon}J(u^*+\varepsilon h)\Big|_{0^+}=\int(f_u+\lambda g_u)h\,
 
 **Example.** At $u^*=b$ only $h\le0$ is allowed.
 
-**Came from:** [Optimality conditions with bounds](./bounded-conditions.md)
+**Came from:** [[bounded-conditions|Optimality conditions with bounds]]
 
-**Tunnels:** [Transversality condition with payoff](./transversality.md) (Same λ, now with one-sided variations.)
+**Tunnels:** [[transversality|Transversality condition with payoff]] (Same λ, now with one-sided variations.)

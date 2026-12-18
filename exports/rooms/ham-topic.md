@@ -10,8 +10,8 @@ Even when $u^*$ jumps, $H$ doesn't: jumps only happen between control values wit
 
 **Precisely.** $\tilde H(t)=H(t,x^*(t),u^*(t),\lambda(t))$, a priori only piecewise continuous.
 
-**Example.** [Bang-bang](./bang-bang.md) switch at $t=1$: $H_u=0$ there, so both controls give the same $H$.
+**Example.** [[bang-bang|Bang-bang]] switch at $t=1$: $H_u=0$ there, so both controls give the same $H$.
 
-**Came from:** [Optimal control](./opt.md)
+**Came from:** [[opt|Optimal control]]
 
-**Doors from here:** [Lipschitz continuity of the Hamiltonian](./ham-lipschitz.md)
+**Doors from here:** [[ham-lipschitz|Lipschitz continuity of the Hamiltonian]]

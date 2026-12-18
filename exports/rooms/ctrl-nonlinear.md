@@ -6,8 +6,8 @@
 
 > Curved dynamics, no matrix to test. So what do you check?
 
-Two tools. (1) [Linearise](./lin-topic.md) at an equilibrium and check [Kalman](./kalman-cor.md): sufficient, not necessary. (2) [Lie brackets](./lie-bracket.md): alternating pushes along $g_1$ and $g_2$ create motion in the new direction $[g_1,g_2]$. If the brackets span $\mathbb R^n$, you can move in every direction ([Chow–Rashevskii](./chow-local.md)). With drift you need more: [recurrence](./weakly-recurrent.md), or you only get [Krener](./krener.md)'s weaker conclusion.
+Two tools. (1) [[lin-topic|Linearise]] at an equilibrium and check [[kalman-cor|Kalman]]: sufficient, not necessary. (2) [[lie-bracket|Lie brackets]]: alternating pushes along $g_1$ and $g_2$ create motion in the new direction $[g_1,g_2]$. If the brackets span $\mathbb R^n$, you can move in every direction ([[chow-local|Chow–Rashevskii]]). With drift you need more: [[weakly-recurrent|recurrence]], or you only get [[krener|Krener]]'s weaker conclusion.
 
-**Came from:** [Controllability](./ctrl.md)
+**Came from:** [[ctrl|Controllability]]
 
-**Doors from here:** [Linearization](./lin-topic.md) · [Lie brackets](./lie-topic.md) · [Driftless systems](./driftless-topic.md) · [Systems with drift](./drift-topic.md)
+**Doors from here:** [[lin-topic|Linearization]] · [[lie-topic|Lie brackets]] · [[driftless-topic|Driftless systems]] · [[drift-topic|Systems with drift]]

@@ -8,7 +8,7 @@
 
 $\psi^TG_T\psi=\int\|B^TM^T\psi\|^2$: $G_T$ is singular exactly when some direction $\psi$ is invisible to the control at all times.
 
-**Precisely.** $\dot x=A(t)x+B(t)u$, $u$ unconstrained, is [globally controllable](./global-ctrl.md) in time $T$ for all $x_0$ $\iff$
+**Precisely.** $\dot x=A(t)x+B(t)u$, $u$ unconstrained, is [[global-ctrl|globally controllable]] in time $T$ for all $x_0$ $\iff$
 
 $$G_T=\int_{t_0}^TM(T,t)B(t)B(t)^TM(T,t)^T\,dt$$
 
@@ -48,8 +48,8 @@ Conversely, if $G_T\psi=0$ for some $\psi\neq0$, then $\psi$ is a direction no c
 
    For every control $u$: $\psi^\top(x_u(T)-x^*)=\int_{t_0}^T\psi^\top M(T,t)B(t)u(t)\,dt=0$. All endpoints lie in $\{y:\psi\cdot(y-x^*)=0\}$, so e.g. $x^*+\psi$ is never reached. $\blacksquare$
 
-**Came from:** [Linear time-varying systems](./tv-topic.md)
+**Came from:** [[tv-topic|Linear time-varying systems]]
 
-**Doors from here:** [Fundamental matrix solution](./fundamental-matrix.md) · [Time-varying systems with constraints](./tv-constrained.md)
+**Doors from here:** [[fundamental-matrix|Fundamental matrix solution]] · [[tv-constrained|Time-varying systems with constraints]]
 
-**Tunnels:** [Global controllability](./global-ctrl.md) (G_T invertible ⇔ globally controllable in time T.)
+**Tunnels:** [[global-ctrl|Global controllability]] (G_T invertible ⇔ globally controllable in time T.)
