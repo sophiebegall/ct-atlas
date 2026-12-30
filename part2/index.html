@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Control Theory Part II (stabilisation, Lyapunov, Jurdjevic–Quinn, optimal control with several states) as a rabbit hole, with definition cards, practice, a method arena and an exam map.">
+  <meta name="theme-color" content="#f6f7f4">
+  <title>CT Atlas · Part II</title>
+  <link rel="icon" href="../icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../vendor/katex/katex.min.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="rabbit-hole.css">
+  <link rel="stylesheet" href="battle-arena.css">
+  <link rel="stylesheet" href="exam-map.css">
+  <link rel="stylesheet" href="part2.css">
+  <script defer src="../vendor/katex/katex.min.js"></script>
+  <script defer src="../vendor/katex/contrib/auto-render.min.js"></script>
+  <script defer src="math.js"></script>
+  <script defer src="data.js"></script>
+  <script defer src="hole-data.js"></script>
+  <script defer src="proof-data.js"></script>
+  <script defer src="battle-data.js"></script>
+  <script defer src="practice-data.js"></script>
+  <script defer src="cards-data.js"></script>
+  <script defer src="exam-data.js"></script>
+  <script defer src="rabbit-hole.js"></script>
+  <script defer src="battle-arena.js"></script>
+  <script defer src="practice.js"></script>
+  <script defer src="cards.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#rabbit-hole-view">Skip to the study area</a>
+  <header class="topbar">
+    <a href="./" class="brand" aria-label="CT Atlas Part II home"><span class="brand-icon">∴</span><strong>CT <span>Atlas</span></strong></a>
+    <div class="course-label">CONTROL THEORY · PART II <span>/</span> <b>STABILISATION</b></div>
+    <div class="layout-switch" role="group" aria-label="Choose view">
+      <button id="hole-tab" class="active" aria-pressed="true" title="Explore: start broad and dive deeper">Rabbit hole</button>
+      <button id="cards-tab" aria-pressed="false" title="Definitions and statements, in study order">Definitions</button>
+      <button id="practice-tab" aria-pressed="false" title="Past exam questions, homework and examples, with hints and worked answers">Practice</button>
+      <button id="arena-tab" aria-pressed="false" title="One question at a time: choose the first move">Method Arena</button>
+      <button id="map-tab" aria-pressed="false" title="Both Part II papers of January 2026 and the official question list">Exam map</button>
+    </div>
+    <a class="quiet part-link" href="../">← Part I</a>
+    <button class="quiet" id="about">About &amp; sources <span aria-hidden="true">↗</span></button>
+  </header>
+  <nav id="study-return" aria-label="Return to previous study view" hidden><button id="study-back" class="secondary"></button></nav>
+  <section id="rabbit-hole-view" class="standalone-view rabbit-hole" aria-label="Rabbit hole" tabindex="-1"></section>
+  <section id="practice-view" class="standalone-view" aria-label="Practice" tabindex="-1" hidden></section>
+  <section id="battle-arena-view" aria-label="Method Arena" hidden></section>
+  <section id="cards-view" class="standalone-view" aria-label="Definitions" tabindex="-1" hidden></section>
+  <section id="exam-map-view" class="standalone-view" aria-label="Exam map" hidden></section>
+  <div id="toast" class="toast" role="status" hidden></div>
+  <dialog id="source-dialog"><div class="dialog-head"><span class="eyebrow">ABOUT &amp; SOURCES</span><button id="close-dialog" class="icon-button" aria-label="Close">×</button></div><div id="source-content"></div></dialog>
+  <noscript><p class="no-js">Enable JavaScript to use the atlas.</p></noscript>
+</body>
+</html>
