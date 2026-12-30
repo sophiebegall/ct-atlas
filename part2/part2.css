@@ -1,0 +1,21 @@
+/* Additions for the Part II atlas (definition cards, exam map). */
+.tf-statement{font-weight:500;line-height:1.55;font-size:1.25rem}
+.tf-choice{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 6px}
+.tf-choice button{min-width:120px}
+.tf-verdict{border-left:4px solid var(--green);padding:4px 0 4px 16px;margin:18px 0;line-height:1.7}
+.tf-verdict.is-wrong{border-left-color:var(--prop)}
+.tf-verdict:focus,.tf-statement:focus{outline:none}
+.em-key{margin-top:4px;font-size:.92em}
+.em-key summary{cursor:pointer;color:var(--muted)}
+.practice-body .katex-display,.rh-room .katex-display,.sv-flashcard .katex-display{overflow-x:auto;overflow-y:hidden}
+.practice-body ol,.practice-body ul,.rh-intuition ol,.rh-intuition ul{padding-left:1.3rem;line-height:1.7}
+#cards-view{max-width:52rem;margin:auto;padding:24px 20px 60px;line-height:1.7}
+.tf-choice{align-items:stretch}.tf-choice button{margin:0}
+.em-head [data-mid]{margin-top:12px}
+.part-link{text-decoration:none;white-space:nowrap}
+.em-row{grid-template-columns:42px 1fr 200px 150px}
+.em-list{list-style:none;margin:0;padding:0}
+.em-list li{display:flex;gap:12px;align-items:baseline;border-top:1px solid #f0f3ec;padding:10px 0;font-size:12px;line-height:1.6}
+.em-list button{text-align:left;color:var(--green);text-decoration:underline;text-underline-offset:3px;padding:0}
+.em-proof{font-size:10px;color:#7a5a1e;background:#f8f0dc;border-radius:5px;padding:2px 6px;white-space:nowrap}
+@media(max-width:860px){.em-row{grid-template-columns:42px 1fr}}
